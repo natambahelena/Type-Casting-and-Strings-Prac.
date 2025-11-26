@@ -84,6 +84,17 @@ print("Hello" "\n" "Python")
 path="C:\newfolder\test" 
 print("Tab\tSpace")
 
+#1. Change "Python" to "Pyxhon" by creating a new string.
+s="Python"
+new_s="x" + s[3:]
+print(new_s)
+
+#2. Try changing a character directly and note the error.
+my_string="Python"
+my_string[0]="P"
+print(my_string)
+#runnimg this will give a TypeError
+
 
 
 
